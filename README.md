@@ -166,8 +166,8 @@ sudo docker compose restart
 
 **Adrien Alfred EBOI** — Linux Systems Administrator
 - GitHub : [adrienalfred](https://github.com/adrienalfred)
-- Upwork : *(lien)*
-
+- Upwork : https://www.upwork.com/freelancers/~0133dff3a14bebbd22
+- Linkedin : https://www.linkedin.com/in/adloeboi/
 ---
 
 ## 📄 License
